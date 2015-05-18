@@ -1,6 +1,6 @@
-Welcome to the data_generator wiki!
+# Welcome to the data_generator wiki!
 
-Major players in the Justice League (jleague.org)
+## Major players in the Justice League (jleague.org)
 
 bruce wayne       > Batman
 
