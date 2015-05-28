@@ -19,3 +19,19 @@ billy batson      > Captain Marvel
 john jones        > Martian Manhunter
 
 victor stone      > Cyborg
+
+## Major supervillains...
+
+selina kyle       > catwoman
+
+floyd lawton      > deadshot
+
+dr. harleen frances quinzel     > harley quinn
+
+oswald chesterfield cobblepot   > penguin
+
+dr. pamela lillian isley        > poison ivy
+
+origin unknown    > the joker
+
+
